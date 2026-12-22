@@ -4424,6 +4424,7 @@ std::string getTableNamespacePrefix(const GenericTable &Table,
       {"AArch64PRCTX", "PRCTX"},
       {"AArch64BTIHint", "BTI"},
       {"AArch64PSBHint", "PSB"},
+      {"AArch64TIndexHint", "TIndex"},
   };
 
   std::set<std::pair<std::string, std::string>> ARMNSTypePairs = {
